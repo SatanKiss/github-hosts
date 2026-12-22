@@ -2,7 +2,7 @@
 
 合并 [GitHub520](https://github.com/521xueweihan/GitHub520) 与 [ineo6/hosts](https://github.com/ineo6/hosts) 思路的 GitHub Hosts 加速项目，目标是**尽可能覆盖 GitHub 相关访问**，并支持通过 **URL 方式直接引入 hosts**。
 
-> 数据自动更新（GitHub Actions）。最近更新时间：**2026-12-22T10:56:50+08:00**
+> 数据自动更新（GitHub Actions）。最近更新时间：**2026-12-22T18:54:17+08:00**
 
 ## 一、通过 URL 引入（推荐）
 
@@ -34,72 +34,72 @@
 # GitHub Host Start
 
 # unresolved                  actions.githubusercontent.com
-140.82.112.26                 alive.github.com
-20.29.134.17                  api.github.com
-140.82.114.22                 api.githubcopilot.com
-140.82.114.22                 api.individual.githubcopilot.com
+140.82.112.25                 alive.github.com
+4.249.131.166                 api.github.com
+140.82.112.21                 api.githubcopilot.com
+140.82.113.21                 api.individual.githubcopilot.com
 # unresolved                  assets-cdn.github.com
-185.199.110.133               avatars.githubusercontent.com
-185.199.110.133               avatars0.githubusercontent.com
-185.199.110.133               avatars1.githubusercontent.com
-185.199.110.133               avatars2.githubusercontent.com
-185.199.110.133               avatars3.githubusercontent.com
-185.199.110.133               avatars4.githubusercontent.com
-185.199.110.133               avatars5.githubusercontent.com
-185.199.110.133               camo.githubusercontent.com
-140.82.113.21                 central.github.com
-185.199.110.133               cloud.githubusercontent.com
-20.29.134.24                  codeload.github.com
-140.82.113.21                 collector.github.com
-140.82.113.21                 collector.githubapp.com
-138.91.182.224                copilot-proxy.githubusercontent.com
-185.199.110.133               copilot.githubusercontent.com
+185.199.109.133               avatars.githubusercontent.com
+185.199.109.133               avatars0.githubusercontent.com
+185.199.109.133               avatars1.githubusercontent.com
+185.199.109.133               avatars2.githubusercontent.com
+185.199.109.133               avatars3.githubusercontent.com
+185.199.109.133               avatars4.githubusercontent.com
+185.199.109.133               avatars5.githubusercontent.com
+185.199.109.133               camo.githubusercontent.com
+140.82.112.22                 central.github.com
+185.199.109.133               cloud.githubusercontent.com
+140.82.112.10                 codeload.github.com
+140.82.112.21                 collector.github.com
+140.82.112.21                 collector.githubapp.com
+4.249.131.160                 copilot-proxy.githubusercontent.com
+185.199.109.133               copilot.githubusercontent.com
 13.107.5.93                   default.exp-tas.com
-185.199.110.133               desktop.githubusercontent.com
-185.199.111.154               docs.github.com
-140.82.113.21                 education.github.com
-185.199.110.133               favicons.githubusercontent.com
-4.149.173.82                  ghcr.io
-48.202.91.176                 gist.github.com
-52.216.62.186                 github-cloud.s3.amazonaws.com
-16.15.161.169                 github-com.s3.amazonaws.com
-16.15.214.88                  github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.171.55                  github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.166.13                  github-production-user-asset-6210df.s3.amazonaws.com
-185.199.109.105               github.blog
-48.200.82.112                 github.com
-140.82.114.17                 github.community
-20.99.227.183                 github.dev
-185.199.109.215               github.githubassets.com
+185.199.109.133               desktop.githubusercontent.com
+185.199.108.154               docs.github.com
+140.82.113.22                 education.github.com
+185.199.109.133               favicons.githubusercontent.com
+4.249.131.167                 ghcr.io
+140.82.113.3                  gist.github.com
+16.15.255.167                 github-cloud.s3.amazonaws.com
+16.15.191.145                 github-com.s3.amazonaws.com
+16.15.246.206                 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.246.206                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.164.186                 github-production-user-asset-6210df.s3.amazonaws.com
+185.199.110.105               github.blog
+140.82.114.3                  github.com
+140.82.113.18                 github.community
+52.224.38.193                 github.dev
+185.199.108.215               github.githubassets.com
 151.101.129.194               github.global.ssl.fastly.net
-185.199.110.153               github.io
-185.199.110.133               github.map.fastly.net
-140.82.114.29                 githubapp.com
-185.199.110.153               githubstatus.com
+185.199.109.153               github.io
+185.199.109.133               github.map.fastly.net
+140.82.112.30                 githubapp.com
+185.199.109.153               githubstatus.com
 # unresolved                  graphql.github.com
-140.82.112.26                 live.github.com
-185.199.110.133               media.githubusercontent.com
-140.82.113.21                 models.github.ai
-20.29.134.18                  npm.pkg.github.com
-185.199.110.133               objects.githubusercontent.com
-140.82.112.21                 origin-tracker.githubusercontent.com
-13.107.43.16                  pipelines.actions.githubusercontent.com
-185.199.111.154               pkg-containers.githubusercontent.com
-20.29.134.18                  pkg.github.com
-185.199.110.133               private-user-images.githubusercontent.com
-138.91.182.224                proxy.enterprise.githubcopilot.com
+140.82.112.25                 live.github.com
+185.199.109.133               media.githubusercontent.com
+140.82.112.21                 models.github.ai
+4.249.131.167                 npm.pkg.github.com
+185.199.109.133               objects.githubusercontent.com
+140.82.114.22                 origin-tracker.githubusercontent.com
+13.107.42.16                  pipelines.actions.githubusercontent.com
+185.199.108.154               pkg-containers.githubusercontent.com
+4.249.131.167                 pkg.github.com
+185.199.109.133               private-user-images.githubusercontent.com
+4.249.131.160                 proxy.enterprise.githubcopilot.com
 # unresolved                  proxy.githubcopilot.com
-185.199.110.133               raw.github.com
-185.199.110.133               raw.githubusercontent.com
-104.21.60.54                  rawcdn.githack.com
-185.199.110.133               support.github.com
+185.199.109.133               raw.github.com
+185.199.109.133               raw.githubusercontent.com
+172.67.192.117                rawcdn.githack.com
+185.199.109.133               support.github.com
 # unresolved                  tunnels.api.visualstudio.com
-20.29.134.22                  uploads.github.com
-185.199.110.133               user-images.githubusercontent.com
-185.199.110.153               vscode-auth.github.com
-150.171.110.148               vscode.dev
+140.82.112.13                 uploads.github.com
+185.199.109.133               user-images.githubusercontent.com
+185.199.109.153               vscode-auth.github.com
+150.171.110.210               vscode.dev
 
-# Update time: 2026-12-22T10:56:50+08:00
+# Update time: 2026-12-22T18:54:17+08:00
 # Update url: https://raw.githubusercontent.com/SatanKiss/github-hosts/main/hosts
 # Star: https://github.com/SatanKiss/github-hosts
 # GitHub Host End
